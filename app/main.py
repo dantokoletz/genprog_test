@@ -1,7 +1,12 @@
+import os
+
 from fastapi import FastAPI
 
 app = FastAPI()
 
 @app.get("/status")
-def status():
-    return {"name": "Software Name", "version": "1.0.0"}
+async def read_root():
+    return {
+        "name": "My FastAPI",
+        "version": "0.1.0"
+    }
