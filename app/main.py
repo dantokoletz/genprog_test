@@ -1,8 +1,12 @@
-import json
+import os
+
 from fastapi import FastAPI
 
 app = FastAPI()
 
 @app.get("/status")
-async def read_root() -> dict:
-    return {"name": "FastAPI", "version": "0.6.2"}
+async def read_root():
+    return {
+        "name": "My FastAPI",
+        "version": "0.1.0"
+    }
